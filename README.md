@@ -1,4 +1,6 @@
-# Jelajah (`mobile_first`)
+# Belajar Flutter
+
+# Jelajah
 
 Aplikasi mobile berbasis **Flutter** bergaya **Material 3** untuk menjelajahi rekomendasi destinasi wisata di Indonesia, lengkap dengan pencarian real-time, filter kategori, carousel destinasi populer, detail tempat, daftar favorit, dan halaman profil.
 
