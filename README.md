@@ -86,38 +86,3 @@ mobile_first/
 ├── analysis_options.yaml
 └── pubspec.yaml
 ```
-
----
-
-## Cara Menjalankan
-
-### Prasyarat
-
-- [Flutter SDK](https://docs.flutter.dev/get-started/install) dengan Dart SDK `^3.14.2`
-- Emulator Android / iOS Simulator / perangkat fisik, atau Chrome untuk target web
-
-### Langkah Instalasi
-
-1. **Clone repositori ini:**
-   ```bash
-   git clone https://github.com/<username>/<repo-name>.git
-   cd mobile_first
-   ```
-
-2. **Unduh dependensi:**
-   ```bash
-   flutter pub get
-   ```
-
-3. **Jalankan aplikasi:**
-   ```bash
-   flutter run
-   ```
-   Untuk menjalankan di browser (Flutter Web):
-   ```bash
-   flutter run -d chrome
-   ```
-   Untuk membuat build static website (`build/web/`):
-   ```bash
-   flutter build web
-   ```
